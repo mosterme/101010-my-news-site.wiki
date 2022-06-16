@@ -7,7 +7,7 @@ Debian has Saxon version 9 in their stable packages.
 
 create a wrapper script for convenience.
 
-```java -jar /usr/share/java/Saxon-HE-9.9.1.5.jar \"\$\@\" > ~/bin/saxon```
+```$ echo java -jar /usr/share/java/Saxon-HE-9.9.1.5.jar \"\$\@\" > ~/bin/saxon```
 
 ### Saxonica
 [Saxonica](https://www.saxonica.com/) provides [downloads](https://www.saxonica.com/download/download_page.xml) for different platforms.
