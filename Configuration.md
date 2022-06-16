@@ -16,7 +16,7 @@
 Defines how many items should be displayed for each feed. Can be set globally and / or per `<feed>`
 
 ### icon
-Defines the favicon for the site. May also be used as logo in the site. (default:'📰')
+Defines a Emoji or Unicode char as the favicon for the site. May also be used as logo in the site. (default:'📰')
 
 ### color
 CSS stylesheet with color definitions. Possible values are `blue.css`, `flat.css`, `green.css` or `solarized.css`
