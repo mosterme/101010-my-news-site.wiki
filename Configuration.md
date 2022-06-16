@@ -13,7 +13,7 @@
 </config>
 ```
 ### max
-Defines how many items should be displayed for each feed. Can be set globally and per `<feed>`
+Defines how many items should be displayed for each feed. Can be set globally and / or per `<feed>`
 
 ### icon
 Defines the favicon for the site. May also be used as logo in the site. (default:'📰')
