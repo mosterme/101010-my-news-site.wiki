@@ -24,5 +24,5 @@ CSS stylesheet with color definitions. Possible values are `blue.css`, `flat.css
 ### style
 CSS stylesheet with layout definitions. Possible values are `101010.css`, `planet.css` or `reader.css`
 
-### &lt;feed&gt;
-The list of feed urls that will be displayed on the site. See also [[Which sites are supported?]]
+### feed
+The list of `<feed>*URL*</feed>` entries, that will be displayed on the site. See also [[Which sites are supported?]]
