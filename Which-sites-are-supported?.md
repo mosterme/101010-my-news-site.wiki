@@ -1,5 +1,6 @@
-## Which sites are supported?
-In *theory* all `atom`, `rdf` or `rss` feeds should work. In *practise* the XSL stylesheet is sloppy and websites do strange things with their feeds.
+In *theory* all `atom`, `rdf` or `rss` feeds should work.
+
+In *practise* the XSL stylesheet is sloppy and websites do strange things with their feeds.
 
 However, here is a *short* list of interesting feeds, that were at least somewhat tested. 
 
