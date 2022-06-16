@@ -14,7 +14,7 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed max="1">https://xkcd.com/rss.xml</feed>
 ```
 ```xml
- <!-- tech blogs -->
+  <!-- tech blogs -->
   <feed>https://asktom.oracle.com/pls/apex/asktom.hot.rss</feed>
   <feed>https://asktom.oracle.com/pls/apex/asktom.newest.rss</feed>
   <feed>https://asktom.oracle.com/pls/apex/asktom.popular.rss</feed>
