@@ -25,7 +25,7 @@ However, here is a *short* list of interesting feeds, that were at least somewha
 ```xml
   <!-- other -->
   <feed>https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml</feed>
-  <feed>http://rss.slashdot.org/Slashdot/slashdotMain</feed>
+  <feed>http://rss.slashdot.org/Slashdot/slashdotMain</feed> <!-- https not available -->
   <feed>https://news.yahoo.com/rss/topstories</feed> <!-- only headlines -->
   <feed>https://www.sneakerfiles.com/feed/</feed>
 ```
