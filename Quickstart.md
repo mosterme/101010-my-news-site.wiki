@@ -1,10 +1,5 @@
 ## download / install a recent saxon
-```bash
-pi@raspberry:~ $ sudo apt install libsaxonhe-java
-```
-```bash
-pi@raspberry:~ $ echo java -jar /usr/share/java/Saxon-HE-9.9.1.5.jar \"\$\@\" > /home/pi/bin/saxon
-```
+Have a recent Saxon verions installed. See [[Requirements]].
 ```bash
 pi@raspberry:~ $ which saxon && cat `which saxon`
 /home/pi/bin/saxon
