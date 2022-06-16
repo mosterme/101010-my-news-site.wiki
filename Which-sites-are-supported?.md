@@ -52,8 +52,8 @@ However, here is a *short* list of interesting feeds, that were at least somewha
 ```xml
   <!-- german news outlets -->
   <feed>https://rss.golem.de/rss.php?feed=ATOM1.0</feed>
-  <feed>https://www.faz.net/rss/aktuell/</feed>
   <feed>https://www.spiegel.de/index.rss</feed>
+  <feed>https://www.faz.net/rss/aktuell/</feed>
   <feed>https://www.taz.de/rss.xml</feed>
   <feed>https://www.tagesschau.de/xml/rss2/</feed>
   <feed>https://www.zdf.de/rss/zdf/nachrichten</feed>
