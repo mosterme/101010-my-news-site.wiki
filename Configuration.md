@@ -12,5 +12,8 @@
   <feed>https://www.zdf.de/rss/zdf/nachrichten</feed>
 </config>
 ```
+### max
 
-See [[Which sites are supported?]]
+### icon
+
+See also [[Which sites are supported?]]
