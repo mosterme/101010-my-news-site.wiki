@@ -4,7 +4,7 @@ In *practise* the XSL stylesheet is sloppy and websites do strange things with t
 
 However, here is a *short* list of interesting feeds, that were at least somewhat tested. 
 
-### 
+### web comics
 ```xml
   <!-- web comics -->
   <feed max="1">https://garfieldminusgarfield.net/rss</feed>
@@ -13,6 +13,8 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed max="1">https://www.smbc-comics.com/comic/rss</feed>
   <feed max="1">https://xkcd.com/rss.xml</feed>
 ```
+
+### tech blogs
 ```xml
   <!-- tech blogs -->
   <feed>https://asktom.oracle.com/pls/apex/asktom.hot.rss</feed>
@@ -22,6 +24,8 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed>https://netflixtechblog.com/feed</feed>
   <feed>https://www.linux.com/feed/</feed>
 ```
+
+### other
 ```xml
   <!-- other -->
   <feed>https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml</feed>
@@ -29,11 +33,14 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed>https://news.yahoo.com/rss/topstories</feed> <!-- only headlines -->
   <feed>https://www.sneakerfiles.com/feed/</feed>
 ```
+### german blogs
 ```xml
   <!-- german blogs -->
   <feed>https://blog.fefe.de/rss.xml?html</feed>
   <feed>https://kulturbanause.de/feed/</feed>
 ```
+
+### chip!
 ```xml
   <!-- chip! -->
   <feed>https://www.chip.de/rss/chip_365.xml</feed>
@@ -42,6 +49,8 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed>https://www.chip.de/rss/rss_ssh_news.xml</feed>
   <feed>https://praxistipps.chip.de/feed</feed>
 ```
+
+### heise
 ```xml
   <!-- heise -->
   <feed>https://www.heise.de/newsticker/heise-atom.xml</feed>
@@ -49,6 +58,8 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed>https://www.heise.de/security/rss/news-atom.xml</feed>
   <feed>https://www.heise.de/tp/news-atom.xml</feed> <!-- telepolis -->
 ```
+
+### german news outlets
 ```xml
   <!-- german news outlets -->
   <feed>https://rss.golem.de/rss.php?feed=ATOM1.0</feed>
