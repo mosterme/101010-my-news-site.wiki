@@ -1,4 +1,4 @@
-In *theory* all `atom`, `rdf` or `rss` feeds in the world should work.
+In *theory* all `atom`, `rdf` or `rss` feeds in the whole wide world should work.
 
 In *practise* the xsl stylesheet is sloppy and websites do strange things with their feeds.
 
