@@ -1,4 +1,4 @@
-There are some feeds that will not work easily with the current set-up.
+There are some feeds that will not work easily with the current setup.
 
 The following sites are *not* supported for now.
 
