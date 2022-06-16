@@ -24,22 +24,6 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed>https://www.linux.com/feed/</feed>
   <feed>http://rss.slashdot.org/Slashdot/slashdotMain</feed> <!-- https not available -->
 ```
-### german blogs
-```xml
-  <!-- german blogs -->
-  <feed>https://blog.fefe.de/rss.xml?html</feed>
-  <feed>https://kulturbanause.de/feed/</feed>
-```
-### german news
-```xml
-  <!-- german news -->
-  <feed>https://rss.golem.de/rss.php?feed=ATOM1.0</feed>
-  <feed>https://www.spiegel.de/index.rss</feed>
-  <feed>https://www.faz.net/rss/aktuell/</feed>
-  <feed>https://www.taz.de/rss.xml</feed>
-  <feed>https://www.tagesschau.de/xml/rss2/</feed>
-  <feed>https://www.zdf.de/rss/zdf/nachrichten</feed>
-```
 ### chip!
 ```xml
   <!-- chip! -->
@@ -56,6 +40,22 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed>https://www.heise.de/developer/rss/news-atom.xml</feed>
   <feed>https://www.heise.de/security/rss/news-atom.xml</feed>
   <feed>https://www.heise.de/tp/news-atom.xml</feed> <!-- telepolis -->
+```
+### german blogs
+```xml
+  <!-- german blogs -->
+  <feed>https://blog.fefe.de/rss.xml?html</feed>
+  <feed>https://kulturbanause.de/feed/</feed>
+```
+### german news
+```xml
+  <!-- german news -->
+  <feed>https://rss.golem.de/rss.php?feed=ATOM1.0</feed>
+  <feed>https://www.spiegel.de/index.rss</feed>
+  <feed>https://www.faz.net/rss/aktuell/</feed>
+  <feed>https://www.taz.de/rss.xml</feed>
+  <feed>https://www.tagesschau.de/xml/rss2/</feed>
+  <feed>https://www.zdf.de/rss/zdf/nachrichten</feed>
 ```
 ### other
 ```xml
