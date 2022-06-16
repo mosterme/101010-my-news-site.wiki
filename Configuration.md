@@ -15,16 +15,14 @@
 ### max
 Defines how many items should be displayed for each feed. Can be set globally and per `<feed>`
 
-
 ### icon
 Defines the favicon for the site. May also be used as logo in the site. (default:'📰')
 
 ### color
 CSS stylesheet with color definitions. Possible values are `blue.css`, `flat.css`, `green.css` or `solarized.css`
 
-
 ### style
 CSS stylesheet with layout definitions. Possible values are `101010.css`, `planet.css` or `reader.css`
 
-
-See also [[Which sites are supported?]]
+### &lt;feed&gt;
+The list of feed urls that will be displayed on the site. See also [[Which sites are supported?]]
