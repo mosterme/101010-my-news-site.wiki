@@ -23,7 +23,7 @@ pi@raspberry:~/proj/101010 $ saxon -xsl:101010.xsl -s:config.xml -o:output.html 
       <link rel="stylesheet" type="text/css" href="assets/101010.css">
    </head>
 ```
-## create a cron job to update the site
+## create a cron job to update site
 ```bash
 pi@raspberry:~ $ crontab -l
 # m h dom mon dow   command
