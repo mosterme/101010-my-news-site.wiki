@@ -30,7 +30,7 @@ pi@raspberry:~ $ crontab -l
 @daily  cd /home/pi/proj/101010/ && git pull # (optional) daily git pull in the project folder
 @hourly cd /home/pi/proj/101010/ && /home/pi/bin/saxon -xsl:101010.xsl -s:config.xml -o:index.html
 ```
-## create a sym link for the webserver
+## create a sym link to /var/www/html
 ```bash
 pi@raspberry:~ $ ll /var/www/html/101010
 lrwxrwxrwx 1 root root 20 Jun 12 03:11 /var/www/html/101010 -> /home/pi/proj/101010
