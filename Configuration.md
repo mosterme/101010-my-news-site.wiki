@@ -6,7 +6,7 @@
   color : css file from ./assets/color/  (blue.css, green.css, flat.css or solarized.css)
   theme : css file from ./assets/theme/ (101010.css, planet.css, reader.css or slash.css)
 -->
-<config max="10" icon="📰" color="green.css" theme="r34der.css">
+<config max="10" icon="📰" color="blue.css" theme="101010.css">
   <feed max="1">https://xkcd.com/rss.xml</feed>
   <feed>https://www.taz.de/rss.xml</feed>
   <feed>https://blog.fefe.de/rss.xml?html</feed>
