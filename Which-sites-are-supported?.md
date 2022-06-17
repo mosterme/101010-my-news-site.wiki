@@ -46,6 +46,7 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <!-- german blogs -->
   <feed>https://blog.fefe.de/rss.xml?html</feed>
   <feed>https://kulturbanause.de/feed/</feed>
+  <feed>https://www.serienjunkies.de/rss/news.xml</feed>
 ```
 ### german news
 ```xml
