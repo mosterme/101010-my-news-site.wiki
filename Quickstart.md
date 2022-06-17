@@ -1,4 +1,4 @@
-# download / install a recent saxon
+# download and install a recent saxon
 Have a recent Saxon version installed. See [[Requirements]].
 ```bash
 pi@raspberry:~ $ which saxon && cat `which saxon`
