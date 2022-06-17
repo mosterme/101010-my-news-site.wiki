@@ -22,7 +22,7 @@ pi@raspberry:~/proj/101010 $ saxon -xsl:101010.xsl -s:config.xml -o:output.html 
 ```bash
 pi@raspberry:~ $ crontab -l
 # m h dom mon dow   command
-@weekly cd /home/pi/proj/101010/ && git pull # (optional) daily git pull in the project folder
+@weekly cd /home/pi/proj/101010/ && git pull # (optional) weekly git pull in the project folder
 @hourly cd /home/pi/proj/101010/ && /home/pi/bin/saxon -xsl:101010.xsl -s:config.xml -o:index.html
 ```
 ## create symlink in /var/www/html
