@@ -28,5 +28,5 @@ pi@raspberry:~ $ crontab -l
 ## create symlink in /var/www/html
 ```
 pi@raspberry:~ $ ll /var/www/html/101010
-lrwxrwxrwx 1 root root 20 Jun 12 03:11 /var/www/html/101010 -> /home/pi/proj/101010
+lrwxrwxrwx 1 root root 20 Jun 12 16:11 /var/www/html/101010 -> /home/pi/proj/101010
 ```
