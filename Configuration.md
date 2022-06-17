@@ -1,4 +1,4 @@
-## configuration.xml
+# configuration.xml
 ```xml
 <config max="10" icon="📰" color="blue.css" style="101010.css">
   <feed max="1">https://xkcd.com/rss.xml</feed>
@@ -12,17 +12,17 @@
   <feed>https://www.zdf.de/rss/zdf/nachrichten</feed>
 </config>
 ```
-### max
+## max
 Defines how many items should be displayed for each feed. Can be set globally and / or per `<feed>`
 
-### icon
+## icon
 Defines a Emoji or Unicode char as the favicon for the site. May also be used as logo in the site. (default:'📰')
 
-### color
+## color
 CSS stylesheet with color definitions. Possible values are `blue.css`, `flat.css`, `green.css` or `solarized.css`
 
-### style
+## style
 CSS stylesheet with layout definitions. Possible values are `101010.css`, `planet.css` or `reader.css`
 
-### feed
+## feed
 The list of `<feed>*URL*</feed>` entries, that will be displayed on the site. See also [[Which sites are supported?]]
