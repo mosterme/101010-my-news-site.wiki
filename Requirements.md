@@ -1,4 +1,4 @@
-# Saxon
+# XSLT 2.0 Processor
 
 ## Debian
 Debian has Saxon version 9 in their stable packages.
