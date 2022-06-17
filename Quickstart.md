@@ -3,7 +3,7 @@ Have a recent Saxon version installed. See [[Requirements]].
 ```bash
 pi@raspberry:~ $ which saxon && cat `which saxon`
 /home/pi/bin/saxon
-java -jar /usr/share/java/Saxon-HE-9.9.1.5.jar "$@"
+java -jar /usr/share/java/Saxon-HE.jar "$@"
 ```
 ## clone the repo and test the setup
 ```bash
