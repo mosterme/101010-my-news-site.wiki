@@ -5,7 +5,7 @@ Debian has Saxon version 9 in their stable packages.
 
 ```$ sudo apt install libsaxonhe-java```
 
-create a wrapper script for convenience.
+Create a wrapper script for convenience.
 
 ```$ echo java -jar /usr/share/java/Saxon-HE.jar \"\$\@\" > ~/bin/saxon```
 
