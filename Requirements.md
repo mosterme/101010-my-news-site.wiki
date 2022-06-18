@@ -1,7 +1,7 @@
 # XSLT 2.0 Processor
 
 ## Debian
-Debian has Saxon version 9 in their stable packages.
+Debian has Saxon version 9 in their stable branch.
 
 ```$ sudo apt install libsaxonhe-java```
 
