@@ -1,8 +1,9 @@
-# 101010 - my news site
+# Gallery
 
-a simple news aggregator website. inspired by old sites like [mynewssite.org](https://web.archive.org/web/*/mynewssite.org).
 
-![flat reader](https://mosterme.github.io/101010/assets/img/flat-reader.png)
-![blue 101010](https://mosterme.github.io/101010/assets/img/blue-101010.png)
+
+![blue 101010](https://mosterme.github.io/101010/assets/img/three-column.png)
+![flat planet](https://mosterme.github.io/101010/assets/img/flat-planet.png)
+![green slash](https://mosterme.github.io/101010/assets/img/green-slash.png)
 
 > proudly made *without* docker, javascript, php, python, mysql or postgresql.
