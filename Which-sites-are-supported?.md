@@ -20,6 +20,7 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed>https://asktom.oracle.com/pls/apex/asktom.newest.rss</feed>
   <feed>https://asktom.oracle.com/pls/apex/asktom.popular.rss</feed>
   <feed>https://github.blog/feed/</feed>
+  <feed>https://krebsonsecurity.com/feed/</feed>
   <feed>https://netflixtechblog.com/feed</feed>
   <feed>https://www.linux.com/feed/</feed>
   <feed>http://rss.slashdot.org/Slashdot/slashdotMain</feed> <!-- https not available -->
