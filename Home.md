@@ -2,6 +2,6 @@
 
 a simple news aggregator website. inspired by old sites like [mynewssite.org](https://web.archive.org/web/*/mynewssite.org).
 
-![blue 101010](https://mosterme.github.io/101010/assets/img/example-1.png)
+![blue 101010](https://mosterme.github.io/101010-my-news-site/assets/img/example-1.png)
 
-See the [[Gallery]] or try out some old example pages in [english](https://mosterme.github.io/101010/english.html) or in [german](https://mosterme.github.io/101010/deutsch.html).
+See the [[Gallery]] or try out some old example pages in [english](https://mosterme.github.io/101010-my-news-site/sample/output-en.html) or in [german](https://mosterme.github.io/101010-my-news-site/sample/output-de.html).
