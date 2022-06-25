@@ -23,6 +23,6 @@ SaxonJS 2 CLI |❌| Transformation failure: Error FODC0002 at 101010.xsl<br> Can
 Saxon-HE Net |❌| Error FODC0002 while evaluating xsl:message at line 12 of file 101010.xsl: Exception thrown by URIResolver resolving `https://xkcd.com/rss.xml` against `config.xml'
 Saxon-HE Java |✔️| works as intended.
 
-[^1]: Apparently `libmxl2` and `xsltproc` do not support https.
+[^1]: Apparently `libxml2` and `xsltproc` do not support https.
 * [Bug 400425 - xmllint does not support https dtd](https://bugzilla.gnome.org/show_bug.cgi?id=791491) 
 * [Bug 791491 - xsltproc fails for external entities on https](https://bugzilla.gnome.org/show_bug.cgi?id=400425)
