@@ -1,6 +1,6 @@
 # XSLT Processor
 
-This project requires a modern XSLT Processor.
+This project requires a modern [XSLT Processor](https://en.wikipedia.org/wiki/XSLT#Processor_implementations).
 
 ## Debian
 Debian has Saxon version 9 in their stable branch.
