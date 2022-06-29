@@ -67,4 +67,5 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed>https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml</feed>
   <feed>https://news.yahoo.com/rss/topstories</feed> <!-- only headlines -->
   <feed>https://www.sneakerfiles.com/feed/</feed>
+  <feed max="3">https://www.qwertee.com/rss/</feed>
 ```
