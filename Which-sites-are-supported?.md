@@ -16,7 +16,7 @@ However, here is a *short* list of interesting feeds, that were at least somewha
 ### tech blogs
 ```xml
   <!-- tech blogs -->
-  <feed>https://asktom.oracle.com/pls/apex/asktom.hot.rss</feed> <!-- throws errors sometimes -->
+  <feed>https://asktom.oracle.com/pls/apex/asktom.hot.rss</feed> <!-- might throw errors -->
   <feed>https://asktom.oracle.com/pls/apex/asktom.newest.rss</feed>
   <feed>https://asktom.oracle.com/pls/apex/asktom.popular.rss</feed>
   <feed>https://github.blog/feed/</feed>
