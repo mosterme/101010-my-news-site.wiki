@@ -63,6 +63,7 @@ However, here is a *short* list of interesting feeds, that were at least somewha
 ```xml
   <!-- other -->
   <feed>https://blog.codinghorror.com/rss/</feed>
+  <feed>https://www.joelonsoftware.com/feed/</feed>
   <feed>https://cdn.jwz.org/blog/feed/</feed>
   <feed>https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml</feed>
   <feed>https://news.yahoo.com/rss/topstories</feed> <!-- only headlines -->
