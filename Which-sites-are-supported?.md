@@ -69,6 +69,9 @@ However, here is a *short* list of interesting feeds, that were at least somewha
   <feed>https://www.joelonsoftware.com/feed/</feed>
   <feed>https://cdn.jwz.org/blog/feed/</feed>
   <feed>https://www.engadget.com/rss.xml</feed>
+  <feed>https://daringfireball.net/feeds/main</feed>
+  <feed>https://kotaku.com/rss</feed>
+  <feed>https://www.nytimes.com/wirecutter/feed/</feed>
   <feed>https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml</feed>
   <feed>https://news.yahoo.com/rss/topstories</feed> <!-- only headlines -->
   <feed>https://www.sneakerfiles.com/feed/</feed>
