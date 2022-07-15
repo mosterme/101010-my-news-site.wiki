@@ -29,7 +29,7 @@
   </head>
   <body>
     <outline title="Web Comics" text="Web Comics">
-      <outline max="1" type="rss" title="xkcd.com" text="A webcomic of romance and math humor" xmlUrl="https://xkcd.com/rss.xml" />
+      <outline type="rss" title="xkcd.com" text="A webcomic of romance and math humor" xmlUrl="https://xkcd.com/rss.xml" max="1" />
     </outline>
     <outline title="Newspapers" text="Newspapers">
       <outline type="rss" title="FAZ.NET" text="Aktuelle Nachrichten online" xmlUrl="https://www.faz.net/rss/aktuell/" />
