@@ -25,7 +25,8 @@
 <opml version="1.0">
   <head>
     <title>101010 - my news site</title>
-    <config icon="👨🏻‍💻" color="solarized.css" theme="reader.css"/>
+    <!-- custom "classic" config tag for icon and themes -->
+    <config icon="👨🏻‍💻" color="blue.css" theme="reader.css"/>
   </head>
   <body>
     <outline title="Web Comics" text="Web Comics">
