@@ -26,7 +26,7 @@
   <head>
     <title>101010 - my news site</title>
     <!-- custom "classic" config tag for icon and themes -->
-    <config icon="👨🏻‍💻" color="green.css" theme="reader.css"/>
+    <config icon="👨🏻‍💻" color="blue.css" theme="reader.css"/>
   </head>
   <body>
     <outline title="Web Comics" text="Web Comics">
